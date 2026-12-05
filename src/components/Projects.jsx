@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { PROJECTS } from "../data/portfolio";
+import { CATEGORIES } from "../data/caseStudyDepth";
 import ArrowIcon from "./ArrowIcon";
 import CaseStudyModal from "./CaseStudyModal";
 import ProjectArt from "./ProjectArt";
@@ -23,7 +24,7 @@ function ProjectCard({ project, index, onOpen }) {
         </span>
 
         <span className="project-card__body">
-          <span className="project-card__role">{role}</span>
+          <span className="project-card__role">{project.type || role}</span>
           <strong>{title}</strong>
           <span className="project-card__summary">{summary}</span>
           <span className="chip-list">
@@ -47,6 +48,8 @@ function ProjectCard({ project, index, onOpen }) {
 
 export default function Projects() {
   const [activeProject, setActiveProject] = useState(null);
+  const [category, setCategory] = useState("all");
+  const visible = category === "all" ? PROJECTS : PROJECTS.filter((p) => p.category === category);
 
   return (
     <section className="section projects" id="projects">
@@ -56,8 +59,23 @@ export default function Projects() {
         text="Agency, freelance, and self-driven work. Open any card for the full case study."
       />
 
+      <div className="filters" role="tablist" aria-label="Filter projects">
+        {CATEGORIES.map(({ id, label }) => (
+          <button
+            key={id}
+            type="button"
+            role="tab"
+            aria-selected={category === id}
+            className={`filters__btn ${category === id ? "is-active" : ""}`}
+            onClick={() => setCategory(id)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       <div className="projects__grid">
-        {PROJECTS.map((project, index) => (
+        {visible.map((project, index) => (
           <ProjectCard key={project.id} project={project} index={index} onOpen={setActiveProject} />
         ))}
       </div>
