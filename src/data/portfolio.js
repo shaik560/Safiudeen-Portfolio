@@ -4,6 +4,7 @@ import wixLogo from "../assets/tools/wix.png";
 import wordpressLogo from "../assets/tools/wordpress.png";
 import lovableLogo from "../assets/tools/lovable.png";
 import miroLogo from "../assets/tools/miro.png";
+import { CASE_STUDY_DEPTH } from "./caseStudyDepth";
 
 export const NAV_ITEMS = [
   { id: "home", label: "Home", href: "#home" },
@@ -52,7 +53,7 @@ export const WORKING_STYLE = [
   { title: "Self-direction", note: "Scopes, prioritizes, and finishes without someone else setting the brief." },
 ];
 
-export const PROJECTS = [
+export const BASE_PROJECTS = [
   {
     id: "studycoach",
     title: "StudyCoach AI",
@@ -166,6 +167,7 @@ export const PROJECTS = [
   },
 ];
 
+export const PROJECTS = BASE_PROJECTS.map((p) => ({ ...p, ...CASE_STUDY_DEPTH[p.id] }));
 export const EXPERIENCE = [
   {
     role: "UI/UX Designer",
