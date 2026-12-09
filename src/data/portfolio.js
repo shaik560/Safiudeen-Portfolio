@@ -4,7 +4,6 @@ import wixLogo from "../assets/tools/wix.png";
 import wordpressLogo from "../assets/tools/wordpress.png";
 import lovableLogo from "../assets/tools/lovable.png";
 import miroLogo from "../assets/tools/miro.png";
-import { CASE_STUDY_DEPTH } from "./caseStudyDepth";
 
 export const NAV_ITEMS = [
   { id: "home", label: "Home", href: "#home" },
@@ -19,7 +18,7 @@ export const CONTACT = {
   phone: "+91 9962088548",
   location: "Nagapattinam, Tamil Nadu",
   linkedin: "https://www.linkedin.com/in/shaik-safiudeen/",
-  portfolio: "https://shaik560.github.io/shaiksafiudeen.github.io/secpot.html",
+  portfolio: "https://shaik560.github.io/Safiudeen-Portfolio/",
   resume: "https://shaik560.github.io/shaiksafiudeen.github.io/Shaik_Safiudeen_Resume%284%29.pdf",
 };
 
@@ -36,14 +35,12 @@ export const TOOLS = [
 
 export const UX_PROCESS = [
   "User Research",
-  "Wireframing & IA",
+  "User Flows",
+  "Wireframing",
   "Prototyping",
   "Usability Testing",
-  "User Flows",
   "Responsive Design",
-  "Quantitative Research",
-  "Qualitative Research",
-  "Design Thinking",
+  "Design Systems",
 ];
 
 export const WORKING_STYLE = [
@@ -53,7 +50,7 @@ export const WORKING_STYLE = [
   { title: "Self-direction", note: "Scopes, prioritizes, and finishes without someone else setting the brief." },
 ];
 
-export const BASE_PROJECTS = [
+export const PROJECTS = [
   {
     id: "studycoach",
     title: "StudyCoach AI",
@@ -167,43 +164,48 @@ export const BASE_PROJECTS = [
   },
 ];
 
-export const PROJECTS = BASE_PROJECTS.map((p) => ({ ...p, ...CASE_STUDY_DEPTH[p.id] }));
 export const EXPERIENCE = [
   {
     role: "UI/UX Designer",
     company: "Femtosoft Technologies",
-    period: "2025 — Present",
-    points: ["Designing user interfaces and experiences for ongoing product and client work."],
-    skills: ["Product thinking", "Cross-functional collaboration"],
+    period: "Jun 2026 — Present",
+    points: [
+      "Design dashboard software interfaces in Figma for an ongoing product, from wireframes through to high-fidelity UI.",
+      "Hand off design files to the development team and work with them to build the UI in both React and Angular.",
+      "Keep the built product matching the design by clarifying spacing, states and components as the team builds.",
+    ],
+    skills: ["Dashboard UI", "Developer handoff", "React & Angular"],
   },
   {
     role: "UI/UX Designer",
     company: "Zuntra Digital",
     period: "2024 — 2025",
     points: [
-      "Designed end-to-end UI/UX for 5 client projects, from user research and wireframing through to high-fidelity Figma prototypes.",
-      "Collaborated with developers and product owners to translate requirements into responsive, accessible interfaces.",
-      "Ran usability tests on prototypes and iterated designs to improve task completion and navigation flow.",
+      "Designed the UI/UX for 5 client projects, starting with user research and wireframes and finishing with high-fidelity Figma prototypes.",
+      "Worked with developers and product owners to turn user requirements into responsive, accessible designs.",
+      "Tested prototypes with users and changed the designs based on what they struggled with, mainly to make navigation easier and tasks quicker to finish.",
     ],
-    skills: ["Client management", "Usability testing", "Accessible design"],
+    skills: ["Client projects", "Usability testing", "Accessible design"],
   },
   {
     role: "Jr. Framer Designer",
-    company: "Coders Boutique",
+    company: "Coders Boutique (Remote)",
     period: "Jan — Apr 2025",
     points: [
-      "Designed and developed responsive landing pages in Framer with interactive components, balancing visual design with performance.",
-      "Translated high-fidelity UI mockups into production-ready web experiences.",
+      "Designed and built responsive landing pages in Framer, with interactive components that stayed fast to load.",
+      "Turned finished UI mockups into live, production-ready web pages.",
+      "Worked remotely, delivering design and build work independently while keeping the team updated.",
     ],
-    skills: ["Framer development", "Performance-conscious design"],
+    skills: ["Framer", "Remote work", "Page performance"],
   },
   {
     role: "UI Designer (Freelance)",
     company: "Self-employed",
     period: "2024 — Present",
     points: [
-      "Designed the complete UI for a responsive food court ordering website in Figma, mapping flows from menu browsing to order placement.",
-      "Maintained a structured design system for a consistent experience across mobile and desktop breakpoints.",
+      "Designed a responsive food court ordering website in Figma, covering the whole flow from browsing the menu to placing an order.",
+      "Set up a simple design system so the site looked and worked the same on mobile and desktop.",
+      "Designed a digital menu with clear food categories that works on screen and in print.",
     ],
     skills: ["Design systems", "Client communication"],
   },
