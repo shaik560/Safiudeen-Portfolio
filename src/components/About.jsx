@@ -20,13 +20,14 @@ export default function About() {
       <div className="about__content">
         <h2>Get To Know Me</h2>
         <p>
-          UI/UX Designer with over a year of experience designing user-centric web and mobile
-          interfaces across agency, freelance, and self-driven projects.
+          UI/UX Designer with 1.5 years of experience designing web and mobile interfaces across
+          agency, freelance, and self-driven projects. I take projects from user research and
+          wireframes to tested, high-fidelity prototypes, and I build what I design: responsive
+          Framer sites, and dashboard UI handed off to React and Angular developers.
         </p>
         <p>
-          Skilled in User Research, wire-framing, Prototyping, and Usability Testing Using Figma,
-          Framer, WixStudio, WordPress, Dora, Lovable, Balsamiq, and Miro/FigJam — with a strong
-          product-thinking mindset that turns user needs into functional, responsive digital
+          I work in Figma and Framer, with WixStudio, WordPress, Lovable, Dora, Balsamiq and
+          Miro/FigJam alongside, and I focus on turning user needs into functional, responsive
           products.
         </p>
         <ArrowButton href="#experience" className="about__button">
