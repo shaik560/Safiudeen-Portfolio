@@ -21,15 +21,15 @@ export default function About() {
       <div className="about__content">
         <h2>Get To Know Me</h2>
         <p>
-          UI/UX Designer with <mark className="about__hl">1.5 years</mark> of experience designing{" "}
-          <mark className="about__hl">web and mobile interfaces</mark> for agencies, freelance
+          UI/UX Designer with <strong className="about__hl">1.5 years</strong> of experience designing{" "}
+          <strong className="about__hl">web and mobile interfaces</strong> for agencies, freelance
           clients and my own projects.
         </p>
         <p>
-          I take work from <mark className="about__hl">research and wireframes</mark> to{" "}
-          <mark className="about__hl">tested prototypes</mark> in
-          Figma and Framer. I also build what I design: <mark className="about__hl">responsive Framer sites</mark>{" "}
-          and <mark className="about__hl">dashboard UI</mark> handed off to React and Angular
+          I take work from <strong className="about__hl">research and wireframes</strong> to{" "}
+          <strong className="about__hl">tested prototypes</strong> in
+          Figma and Framer. I also build what I design: <strong className="about__hl">responsive Framer sites</strong>{" "}
+          and <strong className="about__hl">dashboard UI</strong> handed off to React and Angular
           developers.
         </p>
         <ArrowButton href="#experience" className="about__button">
