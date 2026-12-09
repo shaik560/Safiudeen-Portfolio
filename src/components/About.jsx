@@ -1,6 +1,7 @@
 import ArrowButton from "./ArrowButton";
 import aboutBlob from "../assets/about-blob.svg";
 import portrait from "../assets/profile-portrait.png";
+import "../styles/about-clean.css";
 
 export default function About() {
   return (
@@ -20,15 +21,16 @@ export default function About() {
       <div className="about__content">
         <h2>Get To Know Me</h2>
         <p>
-          UI/UX Designer with 1.5 years of experience designing web and mobile interfaces across
-          agency, freelance, and self-driven projects. I take projects from user research and
-          wireframes to tested, high-fidelity prototypes, and I build what I design: responsive
-          Framer sites, and dashboard UI handed off to React and Angular developers.
+          UI/UX Designer with <mark className="about__hl">1.5 years</mark> of experience designing{" "}
+          <mark className="about__hl">web and mobile interfaces</mark> for agencies, freelance
+          clients and my own projects.
         </p>
         <p>
-          I work in Figma and Framer, with WixStudio, WordPress, Lovable, Dora, Balsamiq and
-          Miro/FigJam alongside, and I focus on turning user needs into functional, responsive
-          products.
+          I take work from <mark className="about__hl">research and wireframes</mark> to{" "}
+          <mark className="about__hl">tested prototypes</mark> in
+          Figma and Framer. I also build what I design: <mark className="about__hl">responsive Framer sites</mark>{" "}
+          and <mark className="about__hl">dashboard UI</mark> handed off to React and Angular
+          developers.
         </p>
         <ArrowButton href="#experience" className="about__button">
           More about My Story
