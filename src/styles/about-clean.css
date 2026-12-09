@@ -1,0 +1,24 @@
+/* About section: simpler type + highlights.
+   Overrides only the text styles; layout, portrait and blob stay as they were. */
+
+.about .about__content p {
+  color: rgba(9, 22, 49, 0.78);
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+/* Highlight for the important phrases (soft marker under the text) */
+.about .about__hl {
+  padding: 0 3px;
+  color: var(--navy);
+  font-weight: 600;
+  background: linear-gradient(transparent 58%, rgba(140, 76, 249, 0.28) 58%);
+  border-radius: 3px;
+}
+
+@media (min-width: 901px) {
+  /* A little more room under the "About Me" pill so the heading doesn't touch it */
+  .about .about__content { top: 128px; }
+  .about .about__content h2 { margin-bottom: 26px; }
+  .about .about__content p { max-width: 34em; margin-bottom: 18px; font-size: 18px; }
+}
